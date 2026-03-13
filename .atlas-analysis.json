@@ -1,0 +1,121 @@
+{
+  "projectType": "infrastructure",
+  "projectName": "Alfresco Ubuntu Installer",
+  "projectDescription": "Automated installation scripts for deploying Alfresco Content Services Community Edition on Ubuntu using ZIP distribution files.",
+  "theme": "aspen",
+  "primaryColor": "#242b59",
+  "lightColor": "#8c94ac",
+  "darkColor": "#c8c6d3",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Overview",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "architecture",
+              "prerequisites",
+              "quickstart"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Installation",
+        "groups": [
+          {
+            "group": "Setup",
+            "pages": [
+              "installation/overview",
+              "installation/configuration",
+              "installation/version-profiles"
+            ]
+          },
+          {
+            "group": "Components",
+            "pages": [
+              "installation/components/postgresql",
+              "installation/components/java",
+              "installation/components/tomcat",
+              "installation/components/activemq",
+              "installation/components/alfresco",
+              "installation/components/solr",
+              "installation/components/transform",
+              "installation/components/content-app",
+              "installation/components/nginx"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Operations",
+        "groups": [
+          {
+            "group": "Management",
+            "pages": [
+              "operations/service-management",
+              "operations/verification",
+              "operations/memory-tuning"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "operations/multi-machine",
+              "operations/backup-restore"
+            ]
+          },
+          {
+            "group": "Troubleshooting",
+            "pages": [
+              "operations/troubleshooting",
+              "operations/logs"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Advanced",
+        "groups": [
+          {
+            "group": "Customization",
+            "pages": [
+              "advanced/addons",
+              "advanced/security-https"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Automated installation via bash scripts",
+    "Support for Alfresco 7.4, 23.x, and 25.x versions",
+    "Full stack deployment (PostgreSQL, Tomcat, ActiveMQ, Solr, Transform, Nginx)",
+    "Automatic memory profiling and optimization",
+    "Service management with health checks",
+    "Backup and restore utilities",
+    "Multi-machine deployment support",
+    "Add-on installation support (AMP/JAR)"
+  ],
+  "publicApiSurface": [
+    "00-generate-config.sh - Generate configuration",
+    "01-install_postgres.sh - Install PostgreSQL",
+    "02-install_java.sh - Install Java JDK",
+    "03-install_tomcat.sh - Install Apache Tomcat",
+    "04-install_activemq.sh - Install Apache ActiveMQ",
+    "05-download_alfresco_resources.sh - Download Alfresco artifacts",
+    "06-install_alfresco.sh - Install Alfresco Repository and Share",
+    "07-install_solr.sh - Install Alfresco Search Services",
+    "08-install_transform.sh - Install Transform Service",
+    "09-build_aca.sh - Build Alfresco Content App",
+    "10-install_nginx.sh - Install Nginx reverse proxy",
+    "11-start_services.sh - Start all services",
+    "12-stop_services.sh - Stop all services",
+    "13-backup.sh - Create backups",
+    "14-restore.sh - Restore from backup",
+    "15-install_addons.sh - Install add-ons (AMP/JAR)"
+  ]
+}
